@@ -7,7 +7,7 @@ issueTrackerURL="https://github.com/the-rusty-shackleford/minecraft-miracle-brin
 modId="${mod_id}"
 version="${mod_version}"
 displayName="${mod_name}"
-authors="Rusty Shackleford"
+authors="Chunkworks"
 description='''
 When a blow would kill you, once in a while, it does not.
 A tunable chance (two percent by default) that a lethal hit, from any cause,

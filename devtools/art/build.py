@@ -1,7 +1,7 @@
 """The art of Miracle Bringer, generated.
 
 The halo's gold swatch and the two sounds are written by this script; the
-visitor's skin is not -- it is a player skin Rusty chose, kept as a file
+visitor's skin is not -- it is a player skin chosen, kept as a file
 (see README.md, Provenance). Run with `uv run devtools/art/build.py`
 [textures|sounds]; no arguments does everything.
 """

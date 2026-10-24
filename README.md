@@ -59,8 +59,8 @@ never runs the step that would apply a velocity.
 
 ## Provenance
 
-The visitor's skin, `textures/entity/visitor.png`, is a player skin Rusty
-chose from NameMC: <https://namemc.com/skin/ef9129259b19d66e>. NameMC
+The visitor's skin, `textures/entity/visitor.png`, is a player skin
+chosen from NameMC: <https://namemc.com/skin/ef9129259b19d66e>. NameMC
 states no licence for the skins it hosts and names no author for this one.
 It is used here as it was found; anyone publishing this mod more widely
 should replace it or establish its terms. Everything else in the mod -- the
